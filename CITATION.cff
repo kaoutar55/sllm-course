@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: >-
+  If you reuse these course materials, please cite them as below.
+  The code is under the MIT license (LICENSE). The teaching content
+  (notebook text, documentation, figures) is under CC BY 4.0
+  (LICENSE-CONTENT.md).
+type: software
+title: "Scaling LLMs: Systems, Optimization, and Emerging Paradigms: course labs"
+authors:
+  - family-names: El Maghraoui
+    given-names: Kaoutar
+date-released: 2026-11-30
+repository-code: "https://github.com/kaoutar55/sllm-course"
+license: MIT
+keywords:
+  - large language models
+  - machine learning systems
+  - scaling laws
+  - LLM serving
+  - agentic systems
+preferred-citation:
+  type: generic
+  title: "Scaling LLMs: Systems, Optimization, and Emerging Paradigms: course labs"
+  authors:
+    - family-names: El Maghraoui
+      given-names: Kaoutar
+  year: 2026
+  url: "https://github.com/kaoutar55/sllm-course"
+  notes: "Code under MIT; teaching content under CC BY 4.0."

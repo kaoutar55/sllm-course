@@ -1,6 +1,6 @@
 # Week 12: Multimodal and composite models
 
-Lecture date: Dec 7, 2026. Core papers: Qwen3-VL Technical Report (Bai et al., Qwen Team, 2025); M*: A Modular, Extensible, Serving System for Multimodal Models (Jha et al., 2026).
+Core papers: Qwen3-VL Technical Report (Bai et al., Qwen Team, 2025); M*: A Modular, Extensible, Serving System for Multimodal Models (Jha et al., 2026).
 
 **The notebook.** `SLLM_2026_W12_Multimodal_Composite_Models_Lab.ipynb`. Part A works out how many tokens an image or a video becomes in Qwen3-VL, what a 256K-token context costs, why MRoPE interleaves its frequencies, and what text timestamps and DeepStack add. Part B builds a small M* Walk Graph and looks at KV-cache layout inside loops, streaming edges, world-model rollouts, and the paper's headline numbers.
 
